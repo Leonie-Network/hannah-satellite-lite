@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/gen2brain/malgo v0.11.26
-	golang.design/x/hotkey v0.6.1
+	golang.design/x/hotkey v0.6.6
 	sigs.k8s.io/yaml v1.6.0
 )
 
